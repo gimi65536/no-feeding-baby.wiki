@@ -18,6 +18,8 @@ list:
   - minecraft:sheep
 ```
 
+**But if the list is empty, please write `list: []`.**
+
 ## Key: `whitelistMode`
 The topmost key `whitelistMode` has a Boolean value.
 - `true`: Use whitelist mode. The baby animals in the list can be fed, and the others cannot be fed.
@@ -26,6 +28,8 @@ The topmost key `whitelistMode` has a Boolean value.
 ## Key: `list`
 The topmost key `list` has a list value. The list contains strings like `minecraft:cow`, which are *identifiers* of the animals.
 **Don't omit `minecraft:` for vanilla animals.**
+
+**If the list is empty, please write `list: []`.**
 
 ## Full Example
 ```yaml
